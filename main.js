@@ -33,6 +33,7 @@ class Calculator {
     }
 }
 
+// implememting the calculator functions
 addition_result  = new Calculator(10, 5).add();
 subtraction_result  = new Calculator(10, 5).subtract();
 multiplication_result  = new Calculator(10, 5).multiply();
